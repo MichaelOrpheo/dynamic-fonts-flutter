@@ -7,10 +7,10 @@ import 'package:dynamic_fonts/src/google_fonts_base.dart';
 import 'package:dynamic_fonts/src/google_fonts_descriptor.dart';
 import 'package:dynamic_fonts/src/google_fonts_variant.dart';
 import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
+import 'package:material_ui/material_ui.dart';
 import 'package:mockito/mockito.dart';
 
 class MockHttpClient extends Mock implements http.Client {
